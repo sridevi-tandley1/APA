@@ -1,4 +1,4 @@
-# Libraries the APA lab notebooks were tested with (November 2026).
+# Libraries the APA lab notebooks were tested with (December 2026).
 # Install everything:   pip install -r environment.txt
 # Google Colab already has most of these; run the %pip line at the top of each notebook only if an import fails.
 pandas>=2.0,<3          # Evidently 0.7 does not import with pandas 3 (as of Nov 2026)

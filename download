@@ -1,6 +1,20 @@
 __pycache__/
 *.pyc
-mlruns/
-mlflow.db
 .venv/
 .pytest_cache/
+.ipynb_checkpoints/
+mini-mlflow-flask-ci/mlruns/
+mini-mlflow-flask-ci/mlflow.db
+# artefacts the Level 4 lab notebook writes when executed
+lake/
+stream_ckpt/
+stream_in/
+model/
+drift_report.html
+forecast_api.py
+test_forecast_api.py
+requirements-api.txt
+forecast-ci.yml
+/Dockerfile
+/energy_demand_daily.csv
+/retail_sales_monthly.csv
