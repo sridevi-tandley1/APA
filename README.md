@@ -11,11 +11,11 @@ videos are distributed to students by the instructor; this repository holds the 
 
 | Level | Notebook | What it covers |
 |---|---|---|
-| 1 · Analytics Foundations | `Module1_Fairness_Lab.ipynb` | Loan-approval gap, proxy hunt, per-group audit, three fixes (drop proxy, reweigh, per-group thresholds), the four lenses, cost-per-acquisition arithmetic |
-| 2 · Advanced Regression & Interpretability | `Module2_Regression_Interpretability_Lab.ipynb` | 100-variable spend data where OLS breaks; Ridge/Lasso/ElasticNet with CV; Poisson and negative-binomial GLM; Kaplan–Meier and Cox PH; SHAP and LIME; deciles and cumulative gains; MLP vs logistic; imbalance; the business story |
-| 3 · Time Series Forecasting | `Module3_TimeSeries_Lab.ipynb` | Decomposition, ADF/ACF/PACF, seasonal index (corrected worksheet), SARIMAX, Holt-Winters, Prophet, rolling-origin CV, Monte Carlo and CRPS, structural model, LSTM/GRU, Optuna, VAR |
-| 4 · AI Model Scaling & Deployment | `Module4_Deployment_Lab.ipynb` | Model packaging and metadata, FastAPI endpoint, pytest quality gate, Dockerfile and CI, PySpark batch and Structured Streaming, drift (PSI/KS/Evidently), Prefect champion–challenger retraining |
-| 5 · Real-World Applications | `Module5_Applications_Lab.ipynb` | Apriori market basket, the course car conjoint, churn deciles and the retention budget, analysis traps |
+| 1 · Analytics Foundations | `Module1_Fairness_Lab.ipynb` | Fairness tests and thresholds up front, then: loan-approval gap, proxy hunt, per-group audit, three fixes (drop proxy, reweigh, per-group thresholds), the four lenses, cost-per-acquisition arithmetic |
+| 2 · Advanced Regression & Interpretability | `Module2_Regression_Interpretability_Lab.ipynb` | A "special-case detector" (five questions, thresholds, helper functions), then each case step by step — Look → Test → Decide → Fix → Check: where correlation between marketing levers comes from, VIF and condition number, what collinearity does to OLS, Ridge/Lasso/ElasticNet with CV and a truth check; Poisson → negative binomial; Kaplan–Meier and Cox PH; SHAP and LIME; deciles and gains; MLP vs logistic; the rare-target trap; the business story. Also: three fixes for collinearity (merge, wave index, regularise), stability selection, residual diagnostics, observed-vs-predicted counts, a Gamma GLM for amounts, a case where a neural net wins and an interaction term recovers it, the routine applied to IBM's real Telco file, learning objectives, what to submit, exercises and a cheat sheet |
+| 3 · Time Series Forecasting | `Module3_TimeSeries_Lab.ipynb` | Step by step (Look → Test → Decide → Fix → Check), forecasting special cases up front, exercises, which-model-when cheat sheet. Decomposition, ADF/ACF/PACF, seasonal index (corrected worksheet), SARIMAX, Holt-Winters, Prophet, rolling-origin CV, Monte Carlo and CRPS, structural model, LSTM/GRU, Optuna, VAR |
+| 4 · AI Model Scaling & Deployment | `Module4_Deployment_Lab.ipynb` | Step by step with the deployment decisions and thresholds up front, exercises and cheat sheet. Model packaging and metadata, FastAPI endpoint, pytest quality gate, Dockerfile and CI, PySpark batch and Structured Streaming, drift (PSI/KS/Evidently), Prefect champion–challenger retraining |
+| 5 · Real-World Applications | `Module5_Applications_Lab.ipynb` | Each application step by step to a commercial recommendation and its check, with exercises. Apriori market basket, the course car conjoint, churn deciles and the retention budget, analysis traps |
 
 Instructor notebooks that the Levels also reference: `Advanced_Predictive_Analytics_Module2.ipynb`,
 `Full_Telco_End_to_End_Worked_Solution.ipynb`, `APA_Module3to5_Python Application.ipynb`, `Mod3_Final_Time Series_UseCase.ipynb`,
@@ -39,7 +39,7 @@ pip install -r environment.txt
 ```
 
 `environment.txt` lists the versions the notebooks were last executed with (December 2026). Google Colab already has most of
-them; each notebook's first cell has a commented `%pip` line for anything missing. Note `pandas<3` (Evidently 0.7 does not import
+them; each notebook's first cell installs anything that is missing automatically. Note `pandas<3` (Evidently 0.7 does not import
 with pandas 3) and that PySpark needs Java 17+.
 
 ## Readings
