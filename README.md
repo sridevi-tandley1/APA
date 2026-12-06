@@ -21,6 +21,11 @@ Instructor notebooks that the Levels also reference: `Advanced_Predictive_Analyt
 `Full_Telco_End_to_End_Worked_Solution.ipynb`, `APA_Module3to5_Python Application.ipynb`, `Mod3_Final_Time Series_UseCase.ipynb`,
 `LSTM_RNN.ipynb`, `Neural Network_BIM41.ipynb`, `ConjointAnalysis_New.ipynb`, `Mod4_ConjointAnalysis_New.ipynb`, `Conjoint_simulator.py`.
 
+## Capstone
+
+`CAPSTONE_BRIEF.md` — the individual capstone brief for the December 2026 cohort: topic and data by Wed 9 Dec, submission by
+Sat 12 Dec (data, runnable notebook, 1–5 CXO slides), presentations Sun 13 Dec (5 min + 10 min Q&A).
+
 ## Data
 
 `data/` holds the practice datasets used by the Level 1–3 labs. `loan_applications.csv`, `claims_data.csv` and `customer_churn.csv`
