@@ -23,8 +23,9 @@ Instructor notebooks that the Levels also reference: `Advanced_Predictive_Analyt
 
 ## Capstone
 
-`CAPSTONE_BRIEF.md` — the individual capstone brief for the December 2026 cohort: topic and data by Wed 9 Dec, submission by
-Sat 12 Dec (data, runnable notebook, 1–5 CXO slides), presentations Sun 13 Dec (5 min + 10 min Q&A).
+`CAPSTONE_BRIEF.md` — the individual capstone brief for the December 2026 cohort: topic and data by Wed 9 Dec (topic template,
+data-fitness go/no-go), submission by Sat 12 Dec (data, runnable notebook on `Capstone_Template.ipynb`, 1–5 CXO slides),
+presentations Sun 13 Dec (5 min + 10 min Q&A, scoring in the brief's Annex C).
 
 ## Data
 
